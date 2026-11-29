@@ -40,6 +40,9 @@ signal-cli-gael.signal-cli-from-stdin
 
 `sudo ln -s /usr/sbin/sendmail2signal /usr/sbin/sendmail`
 
+**2026-11-29**
+* Updated Gradle to v9.9.3
+
 **2026-11-21**
 * Updated Gradle to v9.9.2
 
