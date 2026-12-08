@@ -9,7 +9,7 @@ sed -i "s/#\$nrconf{restart} = 'i';/\$nrconf{restart} = 'a';/" /etc/needrestart/
 rm -f gradle graalvm-jdk native-image.properties signal-cli
 
 # Set up versions
-SIGNAL_CLI_VERSION="v0.14.10"
+SIGNAL_CLI_VERSION="v0.14.11"
 GRADLE_VERSION="9.9.3"
 GRAALVM_VERSION="25"
 
